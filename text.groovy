@@ -43,9 +43,17 @@ CSG getObject(){
 	ArrayList<String> option=new ArrayList<>()
 	option.addAll(fontOptions)
 	option.add("System Regular")
+	String defaultFont = option.get(option.size()-1);
 	StringParameter font = new StringParameter(	args[0]+"_CaDoodle_TextGeneration_Font",
-		option.get(option.size()-1),option)
-	CSG text = CSG.text(word.getStrValue() ,  10,  20, font.getStrValue())
+		defaultFont,option)
+	
+	CSG text=null;
+	try {
+		text = CSG.text(word.getStrValue() ,  10,  20, font.getStrValue())
+	}catch(Throwable t) {
+		font.setStrValue(defaultFont)
+		text = CSG.text(word.getStrValue() ,  10,  20, font.getStrValue())
+	}
 	text=   text.toZMin()
 				.rotz(-90)
 				.moveToCenterX()
