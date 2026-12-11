@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   viewBox="0 0 100.0 100.0"
+   id="svg2"
+   width="28.222222912098783mm"
+   height="28.222222912098783mm"
+   sodipodi:docname="horn.SVG"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer2"
+     showgrid="false"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="8"
+     inkscape:cx="21.6875"
+     inkscape:cy="114.9375"
+     inkscape:window-width="1737"
+     inkscape:window-height="1133"
+     inkscape:window-x="66"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1" />
+  <g
+     inkscape:label="End"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline">
+    <path
+       id="path970"
+       style="fill:none;stroke:#000000;stroke-width:0.102756"
+       d="M 22.617187,104.41405 A 20.214844,20.507812 0 0 1 2.4023438,124.92186 20.214844,20.507812 0 0 1 -17.8125,104.41405 20.214844,20.507812 0 0 1 2.4023438,83.906235 20.214844,20.507812 0 0 1 22.617187,104.41405 Z" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Start">
+    <path
+       id="path362"
+       style="fill:none;stroke:#000000;stroke-width:0.102756"
+       d="M 5.3906249,102.30468 A 4.3945312,4.453125 0 0 1 0.99609369,106.7578 4.3945312,4.453125 0 0 1 -3.3984376,102.30468 4.3945312,4.453125 0 0 1 0.99609369,97.851555 4.3945312,4.453125 0 0 1 5.3906249,102.30468 Z" />
+  </g>
+</svg>
